@@ -1,403 +1,400 @@
+HTML
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>West WiFi | Network Update</title>
+<title>West WiFi | Merry Christmas</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
 <style>
-
-*{
+* {
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
-body{
+body {
     font-family:'Poppins',sans-serif;
-    background:linear-gradient(135deg,#0047AB,#007BFF);
+    background:linear-gradient(135deg,#002b5c,#0052cc,#087be8);
     min-height:100vh;
     display:flex;
-    justify-content:center;
     align-items:center;
-    padding:25px;
+    justify-content:center;
+    padding:20px;
+    overflow-x:hidden;
 }
 
-.container{
+.container {
     width:100%;
-    max-width:760px;
+    max-width:720px;
     background:white;
-    border-radius:20px;
+    border-radius:22px;
     overflow:hidden;
-    box-shadow:0 20px 60px rgba(0,0,0,.25);
+    box-shadow:0 20px 60px rgba(0,0,0,.3);
     animation:fadeUp .7s ease;
 }
 
-.header{
-
-    background:linear-gradient(135deg,#0052cc,#0088ff);
-
+.header {
+    background:linear-gradient(135deg,#003b80,#006ce0);
     color:white;
-    padding:45px 35px;
     text-align:center;
-
+    padding:45px 25px 40px;
+    position:relative;
 }
 
-.header i{
+.decorations {
+    font-size:25px;
+    letter-spacing:12px;
+    color:#ffd76a;
+    margin-bottom:18px;
+}
 
-    font-size:60px;
+.header .wifi-icon {
+    font-size:48px;
     margin-bottom:15px;
-
 }
 
-.header h1{
-
-    font-size:2.2rem;
-    font-weight:600;
-    margin-bottom:8px;
-
+.header h1 {
+    font-size:2.4rem;
+    font-weight:800;
+    color:#fff;
 }
 
-.header p{
+.header h2 {
+    color:#ffd76a;
+    font-size:1.6rem;
+    margin-top:8px;
+}
 
+.header p {
+    margin-top:12px;
     opacity:.9;
-
+    font-size:.95rem;
 }
 
-.content{
-
-    padding:40px;
+.content {
+    padding:35px;
     color:#444;
     line-height:1.8;
-
 }
 
-.content p{
-
+.content p {
     margin-bottom:18px;
-
 }
 
-.notice{
-
-    background:#f2f8ff;
-    border-left:6px solid #0066ff;
-    padding:25px;
-    border-radius:12px;
-    margin:30px 0;
-
+.gift {
+    background:linear-gradient(135deg,#fff8e5,#fff0c2);
+    border:1px solid #f2d48a;
+    border-radius:16px;
+    padding:27px 20px;
+    text-align:center;
+    margin:28px 0;
 }
 
-.notice h3{
+.gift i {
+    color:#d99a00;
+    font-size:43px;
+    margin-bottom:12px;
+}
 
+.gift h2 {
+    color:#8c6100;
+    font-size:1.5rem;
+    margin-bottom:10px;
+}
+
+.gift .hours {
+    font-size:2.5rem;
+    font-weight:800;
     color:#0052cc;
-    margin-bottom:15px;
-
+    line-height:1.3;
 }
 
-.notice ul{
-
-    margin-left:20px;
-    margin-top:15px;
-
+.gift p {
+    margin-top:10px;
+    color:#725a20;
 }
 
-.notice li{
-
-    margin:10px 0;
-
+.support {
+    background:#f1f7ff;
+    border-left:5px solid #0066cc;
+    border-radius:12px;
+    padding:22px;
+    margin-top:25px;
 }
 
-.whatsapp{
+.support h3 {
+    color:#0052cc;
+    margin-bottom:10px;
+}
 
+.whatsapp {
     background:#25D366;
     color:white;
-    padding:30px;
-    border-radius:15px;
     text-align:center;
-    margin-top:25px;
-
+    border-radius:14px;
+    padding:22px;
+    margin-top:20px;
 }
 
-.whatsapp i{
-
-    font-size:45px;
-    margin-bottom:10px;
-
+.whatsapp i {
+    font-size:35px;
+    margin-bottom:8px;
 }
 
-.phone{
+.whatsapp h3 {
+    font-size:1.2rem;
+}
 
-    font-size:2rem;
+.phone {
+    font-size:1.7rem;
     font-weight:700;
-    margin-top:8px;
-
+    margin:5px 0;
 }
 
-.redirect{
+.whatsapp a {
+    color:white;
+    text-decoration:none;
+}
 
-    margin-top:35px;
+.redirect {
     text-align:center;
-
+    margin-top:30px;
 }
 
-.progress{
+.redirect h3 {
+    color:#0052cc;
+    font-size:1rem;
+}
 
-    width:100%;
-    height:10px;
-    background:#ddd;
-    border-radius:50px;
+.progress {
+    height:8px;
+    background:#e3e3e3;
+    border-radius:30px;
     overflow:hidden;
-    margin:18px 0;
-
+    margin:15px 0;
 }
 
-.progress span{
-
+.progress span {
     display:block;
     width:100%;
     height:100%;
-    background:#007BFF;
+    background:#007bff;
     animation:countdown 30s linear forwards;
-
 }
 
-.button{
-
+.button {
     display:inline-block;
-    margin-top:15px;
-    padding:15px 35px;
+    padding:14px 30px;
     background:#0052cc;
     color:white;
     text-decoration:none;
     border-radius:10px;
-    transition:.3s;
-
+    margin-top:10px;
+    font-weight:600;
 }
 
-.button:hover{
-
-    background:#003d99;
-
+.button:hover {
+    background:#003b91;
 }
 
-.footer{
-
-    background:#f8f8f8;
-    padding:20px;
+.footer {
+    background:#f7f7f7;
+    padding:22px;
     text-align:center;
     color:#777;
-    font-size:.9rem;
-
+    font-size:.85rem;
 }
 
-@keyframes countdown{
-
-    from{width:100%;}
-    to{width:0%;}
-
+.footer strong {
+    color:#0052cc;
 }
 
-@keyframes fadeUp{
+@keyframes countdown {
+    from {width:100%;}
+    to {width:0%;}
+}
 
-    from{
+@keyframes fadeUp {
+    from {opacity:0;transform:translateY(30px);}
+    to {opacity:1;transform:translateY(0);}
+}
 
-        opacity:0;
-        transform:translateY(40px);
+@media(max-width:600px) {
+    .header {padding:35px 18px;}
+    .header h1 {font-size:2rem;}
+    .header h2 {font-size:1.35rem;}
+    .content {padding:24px;}
+    .gift .hours {font-size:2.1rem;}
+    .phone {font-size:1.5rem;}
+}
 
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation:none !important;
     }
-
-    to{
-
-        opacity:1;
-        transform:translateY(0);
-
-    }
-
 }
-
-@media(max-width:700px){
-
-.header{
-
-padding:35px 20px;
-
-}
-
-.header h1{
-
-font-size:1.7rem;
-
-}
-
-.content{
-
-padding:25px;
-
-}
-
-.phone{
-
-font-size:1.5rem;
-
-}
-
-}
-
 </style>
-
 </head>
 
 <body>
 
 <div class="container">
 
-<div class="header">
+    <div class="header">
 
-<i class="fa-solid fa-wifi"></i>
+        <div class="decorations">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-snowflake"></i>
+            <i class="fa-solid fa-gift"></i>
+        </div>
 
-<h1>West WiFi</h1>
+        <i class="fa-solid fa-wifi wifi-icon"></i>
 
-<p>Network Maintenance & Infrastructure Upgrade</p>
+        <h1>West WiFi</h1>
 
-</div>
+        <h2>Merry Christmas!</h2>
 
-<div class="content">
+        <p>Connecting People. Sharing Joy.</p>
 
-<p><strong>Dear Valued West WiFi Users,</strong></p>
+    </div>
 
-<p>
+    <div class="content">
 
-We would like to inform you that we have recently completed
-network maintenance and infrastructure upgrades as part of our
-ongoing commitment to improving the quality, reliability and
-performance of our service.
+        <p><strong>Dear Valued Customer,</strong></p>
 
-</p>
+        <p>
+            As we celebrate this special Christmas season,
+            we would like to take a moment to thank you for
+            being part of the West WiFi family.
+        </p>
 
-<p>
+        <p>
+            Your continued support and trust throughout the
+            year mean a great deal to us. Every connection
+            you make helps us grow and improve our service
+            to the community.
+        </p>
 
-Over the coming days, we will continue monitoring network
-performance and make any necessary adjustments to ensure the
-best possible experience for all users.
+        <div class="gift">
 
-</p>
+            <i class="fa-solid fa-gift"></i>
 
-<div class="notice">
+            <h2>A Little Christmas Gift From Us!</h2>
 
-<h3><i class="fa-solid fa-circle-info"></i> Need Assistance?</h3>
+            <div class="hours">1 HOUR FREE</div>
 
-<p>
+            <p>
+                Enjoy our complimentary 1-hour WiFi option
+                as our way of saying THANK YOU!
+            </p>
 
-If you experience any connectivity issues or notice anything
-unusual, please send us a WhatsApp message including:
+            <p>
+                Because Christmas is about sharing.
+            </p>
 
-</p>
+        </div>
 
-<ul>
+        <p>
+            As we look forward to the New Year, we remain
+            committed to bringing you reliable connectivity,
+            better service and an even better online experience.
+        </p>
 
-<li><strong>Your Voucher Code</strong></li>
+        <div class="support">
 
-<li><strong>Your Physical Address / Location</strong></li>
+            <h3>
+                <i class="fa-solid fa-headset"></i>
+                We're Here to Help
+            </h3>
 
-<li><strong>A brief description of the issue</strong></li>
+            <p>
+                Experiencing any connectivity challenges?
+                Our support team is ready to assist.
+            </p>
 
-</ul>
+        </div>
 
-<p style="margin-top:15px;">
+        <div class="whatsapp">
 
-This information will help us identify and resolve any remaining
-issues as quickly as possible.
+            <i class="fa-brands fa-whatsapp"></i>
 
-</p>
+            <h3>West WiFi Customer Support</h3>
 
-</div>
+            <div class="phone">
+                <a href="https://wa.me/263778885154">
+                    077 888 5154
+                </a>
+            </div>
 
-<div class="whatsapp">
+            <p>Reach us on WhatsApp</p>
 
-<i class="fa-brands fa-whatsapp"></i>
+        </div>
 
-<h2>WhatsApp Support</h2>
+        <div class="redirect">
 
-<div class="phone">077 888 5154</div>
+            <h3>
+                Enjoy your internet experience!
+            </h3>
 
-</div>
+            <p>
+                Continuing to the internet in
+                <strong><span id="timer">30</span> seconds</strong>
+            </p>
 
-<div class="redirect">
+            <div class="progress">
+                <span></span>
+            </div>
 
-<h3>
+            <a href="https://www.google.com" class="button">
+                <i class="fa-solid fa-globe"></i>
+                Continue to Internet
+            </a>
 
-You will be redirected to the Internet in
+        </div>
 
-<span id="timer">30</span> seconds
+        <p style="margin-top:30px;text-align:center;">
+            Wishing you and your loved ones a
+            <strong>Merry Christmas and a Prosperous New Year!</strong>
+        </p>
 
-</h3>
+    </div>
 
-<div class="progress">
+    <div class="footer">
 
-<span></span>
+        <strong>West WiFi</strong><br>
+        Reliable Community Internet<br><br>
+        © 2026 West WiFi. Thank you for connecting with us.
 
-</div>
-
-<a href="https://www.google.com" class="button">
-
-<i class="fa-solid fa-globe"></i>
-
-Continue to Internet Now
-
-</a>
-
-</div>
-
-<p style="margin-top:35px;">
-
-Thank you for your continued support and for choosing
-<strong>West WiFi</strong>. We appreciate your patience as we
-continue enhancing our network.
-
-</p>
-
-</div>
-
-<div class="footer">
-
-© 2026 West WiFi • Reliable Community Internet
-
-</div>
+    </div>
 
 </div>
 
 <script>
-
 let seconds = 30;
 
 const timer = document.getElementById("timer");
 
-const interval = setInterval(function(){
+const interval = setInterval(function() {
 
     seconds--;
 
-    timer.innerHTML = seconds;
+    timer.textContent = seconds;
 
-    if(seconds<=0){
-
+    if(seconds <= 0) {
         clearInterval(interval);
-
-        window.location.href="https://www.google.com";
-
+        window.location.href = "https://www.google.com";
     }
 
-},1000);
-
+}, 1000);
 </script>
 
 </body>
